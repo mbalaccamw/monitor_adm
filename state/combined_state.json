@@ -1,16 +1,4 @@
 {
-  "https://www.adm.gov.it/portale/concorso-pubblico-a-complessivi-415-posti-area-assistenti-di-cui-10-riservati-alla-provincia-autonoma-di-bolzano-presso-l-agenzia-delle-dogane-e-dei-monopoli": {
-    "ts": 1797519037,
-    "keywords": [
-      "convocazioni",
-      "graduatorie",
-      "scorrimento"
-    ],
-    "pdfs": [],
-    "text_hash": "b85ff8d3afec0779b02f88c49dccab3197889e42473213b5dc2433a258b7654d",
-    "pdfs_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "combined_hash": "129e68f61f4d4e8192ce67858a0ac5bf549ecc451a3505400e4db36299260e67"
-  },
   "https://www.adm.gov.it/portale/-/convocazioni-3": {
     "ts": 1797953508,
     "keywords": [
@@ -24,6 +12,18 @@
     "text_hash": "671d53cb3b5e94fd383f0b76342fd925dd633848e6c72ca8251e8f6bf1327cee",
     "pdfs_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "combined_hash": "a34cc7774833c6b0058b11be8cca050f31417496df3fb5b5e9106bbffe95d196"
+  },
+  "https://www.adm.gov.it/portale/concorso-pubblico-a-complessivi-415-posti-area-assistenti-di-cui-10-riservati-alla-provincia-autonoma-di-bolzano-presso-l-agenzia-delle-dogane-e-dei-monopoli": {
+    "ts": 1797519037,
+    "keywords": [
+      "convocazioni",
+      "graduatorie",
+      "scorrimento"
+    ],
+    "pdfs": [],
+    "text_hash": "b85ff8d3afec0779b02f88c49dccab3197889e42473213b5dc2433a258b7654d",
+    "pdfs_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "combined_hash": "129e68f61f4d4e8192ce67858a0ac5bf549ecc451a3505400e4db36299260e67"
   },
   "adm_state.json": {
     "ts": 1756282459,
